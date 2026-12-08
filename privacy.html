@@ -14,7 +14,7 @@
 <main>
   <h1>Chính sách quyền riêng tư</h1>
   <p>Cập nhật ngày 08/12/2026. Chính sách này áp dụng cho học liệu CHONG CHÓNG, mẫu đăng ký của CHONG CHÓNG và công cụ nội bộ
-    «CHONG CHONG» dùng để đăng video lên YouTube.</p>
+    «CHONG CHONG» dùng để đăng video lên YouTube và TikTok.</p>
 
   <h2>1. Thông tin ba mẹ điền khi đăng ký</h2>
   <p>Mẫu đăng ký chỉ hỏi thông tin của cha mẹ hoặc người giám hộ: họ tên, gmail nhận chia sẻ, số điện thoại/Zalo (không bắt
@@ -66,7 +66,23 @@
     Có thể thu hồi quyền của công cụ bất cứ lúc nào tại
     <a href="https://security.google.com/settings/security/permissions">trang quyền truy cập tài khoản Google</a>.</p>
 
-  <h2>6. Thay đổi</h2>
+  <h2>6. Công cụ «CHONG CHONG» và dữ liệu TikTok</h2>
+  <p>Với TikTok, công cụ cũng chỉ kết nối với tài khoản TikTok của chính chủ sở hữu, qua TikTok Login Kit và Content Posting
+    API, với các quyền sau:</p>
+  <ul>
+    <li><code>user.info.basic</code>: mã tài khoản, tên hiển thị;</li>
+    <li><code>user.info.profile</code>: tên người dùng (@…), để kiểm tra đã nối đúng tài khoản của chủ sở hữu;</li>
+    <li><code>video.upload</code>: tải video vào hộp nháp TikTok của chủ sở hữu; chủ sở hữu tự xem lại và đăng trong ứng dụng
+      TikTok;</li>
+    <li><code>video.list</code>: đọc danh sách và số liệu xem, thích, bình luận, chia sẻ của video trên tài khoản đó.</li>
+  </ul>
+  <p>Công cụ không đọc tin nhắn, danh sách theo dõi hay dữ liệu của người dùng TikTok khác. Khoá truy cập được lưu trong tệp
+    cấu hình trên máy của chủ sở hữu và không được gửi cho bên thứ ba. Dữ liệu trên TikTok còn chịu
+    <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en">Chính sách quyền riêng tư của TikTok</a>.
+    Có thể thu hồi quyền của công cụ bất cứ lúc nào trong ứng dụng TikTok, mục Cài đặt và quyền riêng tư → Bảo mật và
+    quyền → Quyền của ứng dụng và dịch vụ.</p>
+
+  <h2>7. Thay đổi</h2>
   <p>Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo.</p>
 
   <h2>Summary in English</h2>
@@ -82,10 +98,18 @@
     <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at
     <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>.</p>
+  <p class="en">For TikTok, the same tool uses Login Kit and the Content Posting API only on the owner's own TikTok account:
+    <code>user.info.basic</code> and <code>user.info.profile</code> to confirm the connected account,
+    <code>video.upload</code> to send videos to the owner's TikTok drafts (the owner reviews and posts them in the TikTok
+    app), and <code>video.list</code> to read the statistics of the owner's videos. It does not access messages, followers
+    or other users' data. Tokens stay on the owner's computer and are not shared. See the
+    <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en">TikTok Privacy Policy</a>; access can be revoked in the
+    TikTok app under Settings and privacy → Security &amp; permissions → Apps and services permissions.</p>
 </main>
 <footer>
   © 2026 CHONG CHÓNG
   <a href="./">Trang chủ</a>
+  <a href="terms.html">Điều khoản sử dụng</a>
 </footer>
 </body>
 </html>
